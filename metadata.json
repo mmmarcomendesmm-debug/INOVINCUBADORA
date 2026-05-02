@@ -1,0 +1,6 @@
+{
+  "name": "BarcaBio Consultor",
+  "description": "Portal de consulta e Chatbot inteligente para informações sobre o superalimento proteico BarcaBio da Amazônia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chatbot", "Product Documentation"]
+}

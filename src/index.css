@@ -1,0 +1,22 @@
+@import "@fontsource/inter";
+@import "@fontsource/space-grotesk";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-forest: #0B3D2E;
+  --color-acai: #4B1D5A;
+  --color-cocoa: #4A2C1A;
+  --color-rio: #0E4D64;
+  --color-sand: #E8F2E5; /* Light green background instead of sand */
+  --color-gold: #C6A15B;
+  --color-mint: #F0FAF0; /* New light green */
+}
+
+@layer base {
+  body {
+    @apply bg-sand text-forest antialiased;
+  }
+}
